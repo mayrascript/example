@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Professional woman in a modern tech environment, smiling.",
+      "imageUrl": "https://images.unsplash.com/photo-1610631066894-62452ccb927c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NjQ5NTQzMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "project1",
+      "description": "Screenshot of a clean and modern e-commerce website.",
+      "imageUrl": "https://images.unsplash.com/photo-1620287341639-d141a3a15cfd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3ZWJzaXRlJTIwaW50ZXJmYWNlfGVufDB8fHx8MTc2NDk5OTUyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "website interface"
+    },
+    {
+      "id": "project2",
+      "description": "Dashboard of a SaaS application showing automation analytics.",
+      "imageUrl": "https://images.unsplash.com/photo-1584301952952-8544e5ae7a26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxTYWFTJTIwZGFzaGJvYXJkfGVufDB8fHx8MTc2NTAzMzc0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "SaaS dashboard"
+    },
+    {
+      "id": "project3",
+      "description": "Mobile phone screen showcasing a fintech progressive web app.",
+      "imageUrl": "https://images.unsplash.com/photo-1480694313141-fce5e697ee25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2JpbGUlMjBhcHB8ZW58MHx8fHwxNzY1MDI3OTAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile app"
+    }
+  ]
 }
